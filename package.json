@@ -1,0 +1,46 @@
+{
+  "name": "@makpromak/agent-doctor",
+  "version": "1.0.0",
+  "description": "Zero-dependency security & health doctor + MCP server for Claude Code, Cursor, Codex, Antigravity & Telegram Dictator. Catches Docker CVE-2026-136998, skill prompt injections, MCP rug-pulls & leaked .env keys in 2 seconds.",
+  "type": "module",
+  "bin": {
+    "agent-doctor": "./bin/agent-doctor.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/agent-doctor.mjs",
+    "mcp": "node ./bin/agent-doctor.mjs --mcp",
+    "test": "node --test tests/agent-doctor.test.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "cursor",
+    "codex",
+    "antigravity",
+    "telegram-dictator",
+    "mcp",
+    "mcp-server",
+    "ai-agents",
+    "agent-security",
+    "prompt-injection",
+    "llm-security",
+    "devsecops",
+    "docker-security",
+    "cve-2026-136998",
+    "security-scanner",
+    "sarif",
+    "skills",
+    "zero-dependencies",
+    "cli",
+    "developer-tools"
+  ],
+  "author": "Makariy Ivonchik (@MakaryProAI)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makpromak/agent-doctor.git"
+  },
+  "homepage": "https://github.com/makpromak/agent-doctor#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
